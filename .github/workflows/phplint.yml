@@ -3,7 +3,7 @@ name: PHP Linting
 jobs:
   phplint:
 
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout
@@ -33,8 +33,4 @@ jobs:
       - name: PHP Lint 8.4
         uses: PrestaShopCorp/github-action-php-lint/8.4@v2.3.1
 
-on:
-  push:
-    branches:
-      - main
-      - stable
+on: push
